@@ -1,0 +1,19 @@
+# virtual environment — never push this, it's huge
+venv/
+
+# your API key — never push this
+.env
+
+# ChromaDB local database — no need to push this
+chroma_db/
+
+# temp files created during PDF processing
+temp_*.pdf
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
