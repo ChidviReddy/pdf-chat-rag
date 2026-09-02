@@ -69,7 +69,7 @@ rag_chain.py ───────► Format prompt with chunks + question
    │
    ▼
 Groq LLM ───────────► Generate answer with page citations
-   │                   (llama-3.1-8b-instant)
+   │                   (openai/gpt-oss-20b)
    ▼
 Streamlit UI ───────► Display answer + conversation history
 ```
@@ -85,7 +85,7 @@ Streamlit UI ───────► Display answer + conversation history
 | Chunking | LangChain RecursiveCharacterTextSplitter | Splits on paragraphs first, then sentences — preserves meaning better than fixed splits |
 | Embeddings | sentence-transformers (all-MiniLM-L6-v2) | Runs 100% locally, no API cost, strong performance for semantic search |
 | Vector Database | ChromaDB | Runs locally with zero setup, persists to disk, perfect for single-user apps |
-| LLM | Groq (llama-3.1-8b-instant) | Free tier with 14,400 requests/day, extremely fast inference |
+| LLM | Groq API (openai/gpt-oss-20b) | Free tier, fast inference |
 | UI | Streamlit | Build a working web UI in pure Python with no frontend knowledge needed |
 
 ---

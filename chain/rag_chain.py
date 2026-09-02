@@ -23,11 +23,10 @@ def build_rag_chain(retriever):
     # 0 means very factual and consistent — good for Q&A over documents
     # 1 would mean more creative/random — not what we want here
     llm = ChatGroq(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         temperature=0,
-        api_key=os.getenv("GROQ_API_KEY")  # reads key from .env file
+        api_key=os.getenv("GROQ_API_KEY")
     )
-
     # Define the prompt template
     # this is exactly what gets sent to the LLM every time
     # {context} will be replaced with retrieved chunks
